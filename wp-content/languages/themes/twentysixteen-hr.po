@@ -1,0 +1,449 @@
+# Translation of Themes - Twenty Sixteen in Croatian
+# This file is distributed under the same license as the Themes - Twenty Sixteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-02-02 15:46:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: hr\n"
+"Project-Id-Version: Themes - Twenty Sixteen\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Twenty Sixteen is a modernized take on an ever-popular WordPress layout — the horizontal masthead with an optional right sidebar that works perfectly for blogs and websites. It has custom color options with beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail. Twenty Sixteen will make your WordPress look beautiful everywhere."
+msgstr "Tema Twenty Sixteen je unaprijeđeni pristup popularnom WordPress rasporedu sadržaja — horizontalno zaglavlje sa opcionalnom desnom bočnom trakom koja je savršeni dodatak blogovima i web stranicama. Posjeduje mogućnost prilagođavanja boja sa prekrasnim zadanim bojama shema, harmoničnu  i tečnu rešetku koristeći mobile-first pristup, besprijekorna tema u svakom pogledu. Twenty Sixteen će uljepšati vaš WordPress na zaslonu bilo kojeg uređaja."
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:17 inc/block-patterns.php:57
+#, gp-priority: high
+msgid "Twenty Sixteen"
+msgstr "Twenty Sixteen"
+
+#: inc/block-patterns.php:140
+msgid "Pre-Order Now"
+msgstr "Prednarudžba"
+
+#: inc/block-patterns.php:133
+msgid "My new book “Twenty Sixteen” is available for pre-order."
+msgstr "Moja nova knjiga “Twenty Sixteen” je dostupna za prednarudžbu."
+
+#: inc/block-patterns.php:122
+msgid "Call to Action"
+msgstr "Poziv na akciju"
+
+#: inc/block-patterns.php:102
+msgid "— Takashi Irie"
+msgstr "— Takashi Irie"
+
+#: inc/block-patterns.php:98
+msgid "Twenty Sixteen will make your WordPress look beautiful everywhere."
+msgstr "Twenty Sixteen učiniti će da WordPress svugdje izgleda lijepo."
+
+#: inc/block-patterns.php:87
+msgid "Large Blockquote"
+msgstr "Veliki blokcitat"
+
+#: inc/block-patterns.php:73
+msgid "The theme features a harmonious fluid grid using a mobile-first approach. The layout is a modern take on the horizontal masthead with an optional right sidebar."
+msgstr "Tema pruža harmonično prilagodljivi grid koristeći mobile-first pristup. Izgledom, to je moderna rekreacija horizontalnog glavnog zaglavlja s opcionalnom desnom bočnom trakom."
+
+#: inc/block-patterns.php:67
+msgid "Twenty Sixteen will make your WordPress website look beautiful everywhere. Take advantage of its custom color options and beautiful default color schemes."
+msgstr "Twenty Sixteen učiniti će vašu WordPress web-stranicu lijepom svugdje.Iskoristite prednosti korisničkih boja i prekasnih shema boja."
+
+#: inc/block-patterns.php:50
+msgid "Big Title with Two Columns Text"
+msgstr "Veliki naslov s dva stupca teksta"
+
+#: inc/block-patterns.php:38
+msgid "Twenty Sixteen will make your WordPress website look beautiful everywhere. Take advantage of custom color options, beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail."
+msgstr "Twenty Sixteen učiniti će vašu WordPress web-stranicu lijepom svugdje.Iskoristite prednosti korisničkih boja i prekasnih shema boja, harmonično prilagodljivi grid koristeći mobile-first pristup, svaki je detalj ispoliran."
+
+#: inc/block-patterns.php:35
+msgid "Twenty Sixteen is a modern take on the horizontal masthead with an optional right sidebar. It works perfectly for WordPress websites and blogs."
+msgstr "Twenty Sixteen je moderna rekreacija horizontalnog glavnog zaglavlja s opcionalnom desnom bočnom trakom. Savršeno funkcionira za WordPress web-stranice i blogove."
+
+#: inc/block-patterns.php:28
+msgid "Large heading with short description"
+msgstr "Veliki naslov s kratkim opisom"
+
+#: functions.php:218
+msgid "Bright Red"
+msgstr "Jarko crvena"
+
+#: functions.php:213
+msgid "Dark Red"
+msgstr "Tamno crvena"
+
+#: functions.php:208
+msgid "Medium Brown"
+msgstr "Umjereno smeđa"
+
+#: functions.php:203
+msgid "Dark Brown"
+msgstr "Tamno smeđa"
+
+#: functions.php:198
+msgid "Light Blue"
+msgstr "Svjetlo plava"
+
+#: functions.php:193
+msgid "Bright Blue"
+msgstr "Jarko plava"
+
+#: functions.php:188
+msgid "Blue Gray"
+msgstr "Plavo siva"
+
+#: functions.php:183
+msgid "White"
+msgstr "Bjela"
+
+#: functions.php:178
+msgid "Light Gray"
+msgstr "Svjetlo siva"
+
+#: functions.php:173
+msgid "Medium Gray"
+msgstr "Umjereno siva"
+
+#: functions.php:168
+msgid "Dark Gray"
+msgstr "Tamno siva"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:203 template-parts/content.php:30
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "Nastavi čitati<span class=\"screen-reader-text\"> \"%s\"</span>"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: image.php:90 template-parts/content-page.php:41
+#: template-parts/content-search.php:29 template-parts/content-search.php:44
+#: template-parts/content-single.php:49 template-parts/content.php:55
+msgid "Edit<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "Uredi<span class=\"screen-reader-text\"> \"%s\"</span>"
+
+#: inc/customizer.php:347
+msgid "Red"
+msgstr "Crvena"
+
+#. translators: %s: Post title.
+#: comments.php:31
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Jedna misao o &ldquo;%s&rdquo;"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:25
+msgctxt "submit button"
+msgid "Search"
+msgstr "Pretraži"
+
+#: searchform.php:20
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "Pretraži &hellip;"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:17
+msgctxt "label"
+msgid "Search for:"
+msgstr "Pretraži:"
+
+#: footer.php:31
+msgid "Footer Social Links Menu"
+msgstr "Izbornik društvenih poveznica podnožja"
+
+#: footer.php:18
+msgid "Footer Primary Menu"
+msgstr "Primarni izbornik podnožja"
+
+#: functions.php:287
+msgid "Add widgets here to appear in your sidebar."
+msgstr "Ovdje dodajte widgete koji će se pojaviti u bočnoj traci."
+
+#: template-parts/content.php:15
+msgid "Featured"
+msgstr "Istaknuto"
+
+#: template-parts/content-none.php:34
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Izgleda da ne možemo prikazati ono što ste zahtijevali. Možda da pokušate sa pretragom?"
+
+#: template-parts/content-none.php:29
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Nema rezultata za vaš traženi pojam. Pokušajte ponovo koristeći drugu ključnu riječ."
+
+#. translators: %s: Post editor URL.
+#: template-parts/content-none.php:23
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Spremni ste da objavite vašu prvu objavu? <a href=\"%1$s\">Započnite ovdje</a>."
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr "Nije pronađeno"
+
+#. translators: %s: The post author display name.
+#: template-parts/biography.php:36
+msgid "View all posts by %s"
+msgstr "Pregledaj sve objave od %s"
+
+#: template-parts/biography.php:29
+msgid "Author:"
+msgstr "Autor:"
+
+#. translators: Hidden accessibility text.
+#: single.php:44
+msgid "Previous post:"
+msgstr "Prethodna objava:"
+
+#: single.php:42
+msgid "Previous"
+msgstr "Prethodno"
+
+#. translators: Hidden accessibility text.
+#: single.php:40
+msgid "Next post:"
+msgstr "Sljedeća objava:"
+
+#: single.php:38
+msgid "Next"
+msgstr "Sljedeće"
+
+#. translators: %s: The search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Rezultati pretrage za: %s"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:121
+msgctxt "Used before tag names."
+msgid "Tags"
+msgstr "Oznake"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:111
+msgctxt "Used before category names."
+msgid "Categories"
+msgstr "Kategorije"
+
+#: inc/template-tags.php:106 inc/template-tags.php:116
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:90
+msgctxt "Used before publish date."
+msgid "Posted on"
+msgstr "Objavljeno dana"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:58
+msgid "Leave a comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Ostavite komentar<span class=\"screen-reader-text\"> na %s</span>"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:44
+msgctxt "Used before post format."
+msgid "Format"
+msgstr "Format"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:27
+msgctxt "Used before post author name."
+msgid "Author"
+msgstr "Autor"
+
+#: functions.php:223 inc/customizer.php:357
+msgid "Yellow"
+msgstr "Žuto"
+
+#: inc/customizer.php:337
+msgid "Gray"
+msgstr "Siva"
+
+#: inc/customizer.php:327
+msgid "Dark"
+msgstr "Tamno"
+
+#: inc/customizer.php:317
+msgid "Default"
+msgstr "Izvorno"
+
+#: inc/customizer.php:242
+msgid "Secondary Text Color"
+msgstr "Sekundarna boja teksta"
+
+#: inc/customizer.php:221
+msgid "Main Text Color"
+msgstr "Glavna boja teksta"
+
+#: inc/customizer.php:200
+msgid "Link Color"
+msgstr "Boja poveznice"
+
+#: inc/customizer.php:176
+msgid "Page Background Color"
+msgstr "Pozadinska boja stranice"
+
+#: inc/customizer.php:153
+msgid "Base Color Scheme"
+msgstr "Osnovna shema boja"
+
+#. translators: %s: The current WordPress version.
+#: inc/back-compat.php:45 inc/back-compat.php:62 inc/back-compat.php:85
+msgid "Twenty Sixteen requires at least WordPress version 4.4. You are running version %s. Please upgrade and try again."
+msgstr "Za korištenje Twenty Sixteen potrebna je najmanje inačica WordPress 4.4. Koristite inačicu %s. Nadogradite i pokušajte ponovno."
+
+#: image.php:109 single.php:31
+msgctxt "Parent post link"
+msgid "<span class=\"meta-nav\">Published in</span><span class=\"post-title\">%title</span>"
+msgstr "<span class=\"meta-nav\">Objavljeno u</span><span class=\"post-title\">%title</span>"
+
+#. translators: Hidden accessibility text.
+#: image.php:79
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr "Pun veličina"
+
+#: image.php:58 template-parts/content-page.php:25
+#: template-parts/content-single.php:27 template-parts/content.php:37
+msgid "Pages:"
+msgstr "Stranice:"
+
+#: image.php:26
+msgid "Next Image"
+msgstr "Sljedeća slika"
+
+#: image.php:25
+msgid "Previous Image"
+msgstr "Prethodna slika"
+
+#: header.php:55
+msgid "Menu"
+msgstr "Izbornik"
+
+#. translators: Hidden accessibility text.
+#: header.php:31
+msgid "Skip to content"
+msgstr "Preskoči na sadržaj"
+
+#: functions.php:442
+msgid "collapse child menu"
+msgstr "zatvori podizbornik"
+
+#: functions.php:441
+msgid "expand child menu"
+msgstr "proširi podizbornik"
+
+#. translators: If there are characters in your language that are not supported
+#. by Inconsolata, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:356
+msgctxt "Inconsolata font: on or off"
+msgid "on"
+msgstr "uklj."
+
+#. translators: If there are characters in your language that are not supported
+#. by Montserrat, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:348
+msgctxt "Montserrat font: on or off"
+msgid "on"
+msgstr "off"
+
+#. translators: If there are characters in your language that are not supported
+#. by Merriweather, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:340
+msgctxt "Merriweather font: on or off"
+msgid "on"
+msgstr "on"
+
+#: functions.php:309
+msgid "Content Bottom 2"
+msgstr "Donji sadržaj 2"
+
+#: functions.php:299 functions.php:311
+msgid "Appears at the bottom of the content on posts and pages."
+msgstr "Prikazuje se pri dnu sadržaja objava i stranica."
+
+#: functions.php:297
+msgid "Content Bottom 1"
+msgstr "Donji sadržaj 1"
+
+#: functions.php:285
+msgid "Sidebar"
+msgstr "Bočna traka"
+
+#: functions.php:100 header.php:72
+msgid "Social Links Menu"
+msgstr "Izbornik za poveznice društvenih mreža"
+
+#: functions.php:99 header.php:59
+msgid "Primary Menu"
+msgstr "Primarni izbornik"
+
+#. translators: %s: WordPress
+#: footer.php:64
+msgid "Proudly powered by %s"
+msgstr "Ponosno pokreće %s"
+
+#: comments.php:71
+msgid "Comments are closed."
+msgstr "Komentari su isključeni."
+
+#. translators: 1: Number of comments, 2: Post title.
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s misao o &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s misli o &ldquo;%2$s&rdquo;"
+msgstr[2] "%1$s misli o &ldquo;%2$s&rdquo;"
+
+#. translators: Hidden accessibility text.
+#: archive.php:55 image.php:63 index.php:52 search.php:47
+#: template-parts/content-page.php:30 template-parts/content-single.php:32
+#: template-parts/content.php:42
+msgid "Page"
+msgstr "Stranica"
+
+#: archive.php:53 index.php:50 search.php:45
+msgid "Next page"
+msgstr "Sljedeća stranica"
+
+#: archive.php:52 index.php:49 search.php:44
+msgid "Previous page"
+msgstr "Prethodna stranica"
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Izgleda da se ništa ne nalazi na ovoj lokaciji. Možda da probate pretragu?"
+
+#: 404.php:17
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Ups! Ta stranica nije pronađena."
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "WordPress tim"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentysixteen/"
+msgstr "https://wordpress.org/themes/twentysixteen/"
+
+#. Author URI of the theme
+#: style.css footer.php:61
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"
